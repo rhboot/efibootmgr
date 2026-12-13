@@ -1452,7 +1452,7 @@ usage()
 	printf("usage: efibootmgr [options]\n");
 	printf("\t-a | --active         Set bootnum active.\n");
 	printf("\t-A | --inactive       Set bootnum inactive.\n");
-	printf("\t-b | --bootnum XXXX   Modify BootXXXX (hex).\n");
+	printf("\t-b | --bootnum XXXX   Select entry XXXX (hex) for an operation such as -a, -A or -B.\n");
 	printf("\t-B | --delete-bootnum Delete bootnum.\n");
 	printf("\t-c | --create         Create new variable bootnum and add to bootorder at index (-I).\n");
 	printf("\t-C | --create-only    Create new variable bootnum and do not add to bootorder.\n");

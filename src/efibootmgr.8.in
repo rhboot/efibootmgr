@@ -32,7 +32,9 @@ Set bootnum active.
 Set bootnum inactive.
 .TP
 \fB-b | --bootnum \fIXXXX\fB\fR
-Modify Boot\fIXXXX\fR (hex).
+Select entry \fIXXXX\fR (hexadecimal) for an operation such as
+\fB--active\fR, \fB--inactive\fR or \fB--delete-bootnum\fR.
+Specifying the entry number alone does not modify the entry.
 .TP
 \fB-B | --delete-bootnum\fR
 Delete bootnum.
